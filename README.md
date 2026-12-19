@@ -36,4 +36,4 @@ aws eks update-kubeconfig --name <cluster> --region ap-south-1
 In production this shape held 99.9% uptime across 20+ applications while cutting AWS cost ~30% —
 mostly from right-sizing nodes, spot for stateless workloads, and killing idle resources with tags + budgets.
 
-— Purushottam Borase · github.com/devopsparth
+— Purushottam Borase · github.com/purushottam-borase
